@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Титул Система</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <div class="container">
+            <div class="logo">🎓 ТИТУЛ СИСТЕМА</div>
+            <div class="user-info" id="userInfo">
+                <!-- Здесь будет информация о пользователе -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <!-- Главная страница -->
+        <div id="homePage">
+            <h1>Активные выпуски</h1>
+            <div id="editionsList" class="editions-grid">
+                <!-- Сюда загрузятся выпуски -->
+            </div>
+        </div>
+
+        <!-- Страница выпуска -->
+        <div id="editionPage" style="display: none;">
+            <button class="back-btn" onclick="showHome()">← Назад</button>
+            <div id="editionContent"></div>
+        </div>
+
+        <!-- Страница профиля -->
+        <div id="profilePage" style="display: none;">
+            <button class="back-btn" onclick="showHome()">← Назад</button>
+            <div id="profileContent"></div>
+        </div>
+
+        <!-- Страница входа -->
+        <div id="loginPage" style="display: none;">
+            <div class="login-card">
+                <h2>Вход в систему</h2>
+                <p>Введи свое имя для входа (упрощенная версия)</p>
+                <input type="text" id="userName" placeholder="Твое имя" class="login-input">
+                <button onclick="login()" class="login-btn">Войти</button>
+                <p class="hint">В реальном проекте здесь будет вход через ВКонтакте</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
